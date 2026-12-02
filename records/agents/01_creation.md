@@ -2,7 +2,7 @@
 
 ## Version and status
 
-Agent version: team-1.0.0. Test/evidence consolidation: 2026-10-06. Shared repository: https://github.com/Harry-max264/Team-case-3. Instruction baseline: d4ddb139789c6fef8f9e8b4334f73a759b0df312. The commit containing this record is the tested evidence-package version; see root `VERSION_RECORD.md` for its named reference. Contribution decisions were confirmed by the user; final post-test team acceptance has not yet been reported.
+Agent version: team-1.0.0. Test/evidence consolidation: 2026-10-06. Shared repository: https://github.com/Harry-max264/Team-case-3. Instruction baseline: d4ddb139789c6fef8f9e8b4334f73a759b0df312. The commit containing this record is the tested evidence-package version; see root `VERSION_RECORD.md` for its named reference. The original evidence package dates to October 6. On December 1, 2026, Team Milk Almonds confirmed in-class, post-test approval of this exact specialist version for the Lab 11 integration.
 
 ## Governing question and bounded responsibility
 
@@ -50,7 +50,7 @@ Confidence is high for narrow checked historical milestones, moderate for concep
 
 ## Integration recommendation and team judgment
 
-Assistant recommendation: suitable for team review as the bounded Creation expert, subject to the documented test/evidence limits. Contribution choices are confirmed. Final post-test team approval remains awaiting user/team confirmation of this concrete evidence package; no team decision is fabricated. No dissent details about the test results have been supplied.
+Team decision, December 1, 2026: all five members approved Creation team-1.0.0 after testing in class. The specialist enters the final demonstration with the evidence limits described above. The [Lab 11 handoff](../handoff.md#final-demonstration-decision) records the integrated version and responsibilities.
 
 ## Handoff
 

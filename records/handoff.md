@@ -2,7 +2,7 @@
 
 ## Final demonstration decision
 
-On December 1, 2026, Team Milk Almonds approved **`lab11-rc2` for the final demonstration**. The approved build is [commit 70a2493](https://github.com/Milk-Almond/Team-assignment11/commit/70a24937b4b70d493ca97abc20f093cff5fe7035).
+On December 1, 2026, Team Milk Almonds approved **`lab11-rc2` for the final demonstration**. All five members also confirmed the post-test approval of Creation team-1.0.0 and reported completing the Lab 11 work and team review during class. The approved build is [commit 70a2493](https://github.com/Milk-Almond/Team-assignment11/commit/70a24937b4b70d493ca97abc20f093cff5fe7035).
 
 | Team member | Lab 11 responsibility |
 | --- | --- |
@@ -25,11 +25,11 @@ The earlier [Lab 10 team decision](../archive/stockroom/team-review.md) applies 
 
 ## Seven Agent Records and remaining version issues
 
-The machine-readable [manifest](../manifest.json) records each original commit, exact local files and SHA-256 fingerprints. The bundled records preserve original wording; relative links inside historical records are relative to their original repositories. Use the links below to explore the corresponding source tree.
+The machine-readable [manifest](../manifest.json) records each original commit, exact local files and SHA-256 fingerprints. The bundled Creation record adds the December 1 team confirmation to its October evidence. Elsewhere, relative links inside historical records are relative to their original repositories. Use the links below to explore the corresponding source tree.
 
 | Expert / frozen version | Record | Readiness disposition |
 | --- | --- | --- |
-| Creation · team-1.0.0 | [Record](agents/01_creation.md) · [source tree](https://github.com/Milk-Almond/Lab3/tree/42133eef1c180b4280647b70ed57f9d2ec2b2e20/Team-Lab3-Final) | Exact Team-Lab3-Final snapshot identified and invoked. The record explicitly leaves post-test team acceptance pending. Seek that human confirmation before calling all seven formally approved. |
+| Creation · team-1.0.0 | [Record](agents/01_creation.md) · [source tree](https://github.com/Milk-Almond/Lab3/tree/42133eef1c180b4280647b70ed57f9d2ec2b2e20/Team-Lab3-Final) | The team confirmed post-test acceptance of this exact version in class on December 1, 2026. The integrated runs matched its pinned identity. |
 | Innovation · lab4-team-approved-v1.0 | [Record](agents/02_innovation.md) · [source tree](https://github.com/Milk-Almond/Team-Assignment-4/tree/699c8bc9fe3b309df4e5e6908d3ece48ba128256) | RC2 checked the actual identity on the integrated runs; the historical stale candidate is not its runtime. |
 | Promethean · 0.1.3-team | [Record](agents/03_promethean.md) · [source tree](https://github.com/Milk-Almond/Team-Assignment-5/tree/2f4c1910a4ef6c7d22e2fcbfee018f93aecb10ff) | Used the pinned snapshot. RC1 missed explicit general-level abstention in the summary. See the original failure and RC2 retest. |
 | Diffusion · 1.0-team-synthesis | [Record](agents/04_diffusion.md) · [source tree](https://github.com/Milk-Almond/Team-Assignment6/tree/1cb931b0bc432e06b0fe0fdb1873ada0141d648c) | The withheld-population case yielded one accepted abstention. The separate proposed v1.1 is outside this freeze. |
