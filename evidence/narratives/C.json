@@ -35,7 +35,7 @@
     ]
   },
   "fallback": {
-    "text": "Continue current controlled access. Do not upload proprietary data, choose a provider, or infer procurement savings from the vendor claim. Request independent, workload-matched comparison evidence.",
+    "text": "Maintain already authorized access, if any. Do not upload proprietary data, choose a provider, or infer procurement savings from the vendor claim. Request independent, workload-matched comparison evidence.",
     "references": [
       "05_adoption/S3",
       "06_organizational/C1"
