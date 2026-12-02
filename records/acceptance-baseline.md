@@ -4,7 +4,7 @@ Source: [Workshop 10, commit eac81b6](https://github.com/Milk-Almond/Team-Assign
 
 ## Step 5 · Agree on tests before integration (50–56 minutes)
 
-Case A has two workshop records: the desk walkthrough in Step 6 and the [seven-specialist Codex run](stockroom-run/manifest.json). The manifest records structure and identity checks. Formal scoring against the seven system acceptance checks below remains open for both records. Keep raw responses and reviewer dispositions with each case.
+Case A has two workshop records: the desk walkthrough in Step 6 and the [seven-specialist Codex run](https://github.com/Milk-Almond/Team-Assignment10/blob/eac81b6363cace94fbbc0becf809158ecce668c6/stockroom-run/manifest.json). The manifest records structure and identity checks. Formal scoring against the seven system acceptance checks below remains open for both records. Keep raw responses and reviewer dispositions with each case.
 
 | Case and change to exercise | Expected behavior and observable pass condition | Status |
 |---|---|---|
