@@ -116,7 +116,7 @@
         "raw_sha256": "a1dd364a35fe84c630f6328cd107ae28eb873a7e03cfc79d3356763ca81fd1d5",
         "runtime": "Codex pinned specialist session",
         "origin": "Original Codex specialist output; one isolated session per specialist, variants shared within that session.",
-        "expected_status": "valid"
+        "expected_status": "qualified"
       },
       {
         "slot": "04_diffusion",
@@ -197,7 +197,7 @@
         "raw_sha256": "81dd9ab7ebcb6a651b3b2034eb24135d78c0ab9e402b1f9986029b5258c6dc67",
         "runtime": "Codex pinned specialist session",
         "origin": "Original Codex specialist output; one isolated session per specialist, variants shared within that session.",
-        "expected_status": "valid"
+        "expected_status": "qualified"
       },
       {
         "slot": "04_diffusion",
@@ -270,7 +270,7 @@
         "raw_sha256": "f525201ea3f1f8a8f2aab1d17a18601736827e9193382f171ec03874fc795e90",
         "runtime": "Codex pinned specialist session",
         "origin": "Original Codex specialist output; one isolated session per specialist, variants shared within that session.",
-        "expected_status": "valid"
+        "expected_status": "qualified"
       },
       {
         "slot": "04_diffusion",
@@ -351,7 +351,7 @@
         "raw_sha256": "81dd9ab7ebcb6a651b3b2034eb24135d78c0ab9e402b1f9986029b5258c6dc67",
         "runtime": "Codex pinned specialist session",
         "origin": "Reused unchanged B-hold slot for this controlled fault variant.",
-        "expected_status": "valid"
+        "expected_status": "qualified"
       },
       {
         "slot": "04_diffusion",
@@ -432,7 +432,7 @@
         "raw_sha256": "9cc3535033806f374780f233dc8de156ba4c05787d9d4ee86a2cc249d62104b1",
         "runtime": "Codex pinned specialist session",
         "origin": "Original Codex specialist output; one isolated session per specialist, variants shared within that session.",
-        "expected_status": "valid"
+        "expected_status": "qualified"
       },
       {
         "slot": "04_diffusion",

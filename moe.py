@@ -55,7 +55,9 @@ def submit(run, slot, raw, operator, runtime, origin=None):
         status, reason = "valid", "Schema and exact specialist identity match."
         requests = answer["abstention_or_more_information_needed"]
         # Some specialists combine a usable finding with an explicit partial abstention.
-        if any(re.search(r"\b(abstain(?:s|ing)?|abstention)\b", item, re.I) for item in requests):
+        levels = [answer[key] for key in ("general_et_finding", "application_finding", "organization_specific_finding")]
+        explicit_level_abstention = any(re.match(r"\s*(?:I |we )?abstain\b", field, re.I) for field in levels)
+        if explicit_level_abstention or any(re.search(r"\b(abstain(?:s|ing)?|abstention)\b", item, re.I) for item in requests):
             status, reason = "qualified", "Explicit abstention language; inspect scope and information requests."
     except (UnicodeError, ValueError) as error:
         status = "retry" if n == 1 else "unavailable"

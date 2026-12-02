@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-VERSION = "lab11-rc1"
+VERSION = "lab11-rc2"
 
 def read(path):
     return json.loads(path.read_text(encoding="utf-8"))
