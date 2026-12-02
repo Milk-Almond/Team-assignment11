@@ -1,0 +1,13 @@
+{
+  "emerging_technology": "Retrieval-assisted large language model for document drafting",
+  "intended_application": "Draft a source-linked internal research summary from synthetic or public documents. Two analysts check material claims against the originals. Drafts must never reach clients.",
+  "organization": "Hypothetical professional-services firm",
+  "industry_sector": "Professional services",
+  "business_need": "Determine whether review-inclusive drafting time improves without compromising accuracy compared with manual drafting.",
+  "users_stakeholders": "Practice director, two research analysts, information-governance owner, clients affected by accidental disclosure.",
+  "adoption_posture": "Moderate fast follower, open to a reversible shadow experiment.",
+  "capabilities_constraints": "Two trained analysts, a practice director responsible for the comparison, isolated read-only sandbox, manual baseline, four weeks and a proposed USD 2,000 cap. Use of synthetic or public documents in the sandbox is assumed permitted for this exercise.",
+  "risk_consequence_context": "Unsupported claims or accidental disclosure could harm clients. No client data, client delivery or operational reliance. Stop on a material error escaping review, access outside scope or a breached spending cap.",
+  "management_question": "Should the practice director run a four-week internal shadow drafting comparison now, and when should they reconsider?",
+  "time_horizon": "Four weeks; reassess at day 28 or earlier on a stop event."
+}
