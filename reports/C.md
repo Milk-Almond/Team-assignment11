@@ -24,7 +24,7 @@ The hypothetical firm has limited power and cooling capacity. A measured configu
 Creation proposes a 12-week benchmark. Adoption and Organizational Adoption withhold execution until access and site gates are verified. Losing the Landscape comparison makes an ownership choice less defensible. [01_creation/C1](../evidence/responses/C/01_creation.raw) · [05_adoption/C1](../evidence/responses/C/05_adoption.raw) · [06_organizational/C1](../evidence/responses/C/06_organizational.raw)
 
 **Fallback**  
-Continue current controlled access. Do not upload proprietary data, choose a provider, or infer procurement savings from the vendor claim. Request independent, workload-matched comparison evidence. [05_adoption/S3](../evidence/responses/C/05_adoption.raw) · [06_organizational/C1](../evidence/responses/C/06_organizational.raw)
+Maintain already authorized access, if any. Do not upload proprietary data, choose a provider, or infer procurement savings from the vendor claim. Request independent, workload-matched comparison evidence. [05_adoption/S3](../evidence/responses/C/05_adoption.raw) · [06_organizational/C1](../evidence/responses/C/06_organizational.raw)
 
 **Reopen**  
 The executive sponsor should reconvene with facilities, finance and information governance when measurements, independent comparison data, quotes, workload definition and written permissions are available. [05_adoption/C1](../evidence/responses/C/05_adoption.raw) · [06_organizational/C1](../evidence/responses/C/06_organizational.raw)
