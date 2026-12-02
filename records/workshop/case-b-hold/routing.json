@@ -1,0 +1,11 @@
+{
+  "id": "B-hold",
+  "revision": "1",
+  "decision_owner": "Practice director, subject to information-governance approval",
+  "cutoff": "2026-11-03",
+  "source_ids": [
+    "S1",
+    "S2",
+    "B1"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "agent": {
+    "name": "Team Emerging Technology Landscape Agent",
+    "specialty": "Current landscape intelligence, alternatives, dependencies and monitoring",
+    "version": "lab09-landscape-v1.0.0-rc1"
+  },
+  "analytical_question": "What comparison could establish a local advantage over conventional internal drafting within four weeks?",
+  "general_et_finding": "As of 2026-11-03, NIST identifies confabulation as a risk of generative AI. Source retrieval, drafting and verification of claims are distinct capabilities. The register contains no retrieval or drafting benchmark, product or supplier assessment, contract or pricing history, investment series, or deployment observations. It cannot distinguish announcement from availability, pilots or sustained use for any implementation. NIST supplies risk management guidance, without a finding on applicable law.",
+  "application_finding": "The job is an accurate internal summary whose material claims can be checked in the originals. Use manual analyst drafting as the baseline. A plausible substitute is a human-written summary assembled with document search and a source-linked template. Retrieval and source access are dependencies of the model-assisted option. Two-analyst review is a complement in every arm. Assign comparable document sets and briefs, apply the same claim-level acceptance criteria, and record total drafting, verification and correction time and cost per accepted summary, along with failed summaries and errors. If the simpler approach matches the model on time and accuracy, retain it. If accuracy declines, a faster first draft cannot justify further use.",
+  "organization_specific_finding": "The hypothetical intake assumes permission for synthetic or public material in the isolated read-only sandbox. The practice director can sponsor a reversible four-week comparison with two trained analysts within that scope, subject to information-governance approval. The proposed USD 2,000 cap is a team hypothesis for management to approve. Keep client material, client delivery and operational reliance outside the exercise.",
+  "evidence": [
+    {
+      "claim": "Confabulation requires evaluation of the support for generated claims.",
+      "source_or_reference": "S1",
+      "date_or_recency": "July 2024",
+      "evidence_type": "Government technical guidance",
+      "notes": "NIST AI 600-1 §2.2 identifies the hazard. It gives no error rate for retrieval-assisted summaries."
+    },
+    {
+      "claim": "Tolerance for residual error depends on organizational context.",
+      "source_or_reference": "S2",
+      "date_or_recency": "January 2023",
+      "evidence_type": "Government risk management framework",
+      "notes": "NIST AI RMF 1.0 §1.2.2 supplies a rationale for local decision criteria. The firm retains approval authority."
+    },
+    {
+      "claim": "A manual baseline, trained reviewers and a sandbox with assumed permission for the specified materials make a shadow comparison feasible to propose.",
+      "source_or_reference": "B1",
+      "date_or_recency": "Case B revision 1, cutoff 2026-11-03",
+      "evidence_type": "Hypothetical local intake",
+      "notes": "Supplies the four-week horizon and proposed cap. No measured savings, verified implementation or actual corporate authorization."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "The claim that source-linked AI drafts save analyst time remains untested. The evidence identifies a risk and a proposed workflow. Timed matched briefs, reviewed against originals, would test the narrower local claim.",
+    "The intake supplies no observations, service terms, prices or tested configuration. Four weeks of shadow results could inform another bounded decision, with limited transfer to other teams or workloads."
+  ],
+  "confidence_and_uncertainty": "High confidence in the scope stated by the case and the need for a comparable baseline. The direction and size of any net benefit are unknown.",
+  "value_opportunity_implication": "The potential gain is analyst time released after both reviewers finish. Charge correction time and the cost of failed drafts to the method that produced them.",
+  "risk_governance_implication": "Keep drafts internal and have both analysts check material claims against the originals. The director stops on an escaped material error, access outside scope or breach of the approved cap and refers the event to information governance.",
+  "recommendation_management_implication": "Recommend the four-week internal shadow comparison now under the assumed sandbox permission, with the practice director confirming the information-governance scope and cap before use. At day 28 weigh verified quality, review-inclusive time and spending against manual drafting before deciding whether further evaluation is warranted.",
+  "change_monitoring_triggers": [
+    "Practice director and both analysts, at day 28 or earlier if a stop event occurs, compare matched briefs on verified accuracy, review-inclusive time and cost per accepted summary. Retain manual drafting on a tie or a quality loss. Consider a further bounded test only on a documented advantage.",
+    "Analysts and the practice director, for every draft and spend update, stop immediately on a material error escaping review, out-of-scope access or an approved cap breach, preserve the record and notify information governance.",
+    "Information-governance owner and director, before starting and on any model, price, retention or access change, verify the terms and authorized data boundary. Pause if the change invalidates either the comparison or its controls."
+  ],
+  "abstention_or_more_information_needed": [
+    "No evidence supports a supplier ranking, procurement, client-facing use or rollout.",
+    "Obtain the approved cost cap, a recorded configuration and cost basis, and comparable claim-level outcomes before judging net benefit."
+  ]
+}

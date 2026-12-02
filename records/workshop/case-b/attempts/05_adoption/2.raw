@@ -1,0 +1,50 @@
+{
+  "agent": {
+    "name": "Team Emerging Technology Adoption Agent",
+    "specialty": "Bounded contextual adoption action and reversal conditions",
+    "version": "1.2-team-review"
+  },
+  "analytical_question": "Should the director run the four-week shadow comparison, and what finding would change the decision?",
+  "general_et_finding": "Retrieval can supply passages to inspect when drafting a summary. A citation still requires checking whether the passage supports the claim. NIST identifies confabulation as an evaluation risk. The register supplies no task-level maturity benchmark, current model comparison or rate of diffusion among professional-services peers.",
+  "application_finding": "The task has a checkable output. A draft may save drafting time but add source verification and correction work. Compare reviewed summaries on matched briefs against manual drafting with the same sources and review standard. A fixed source-and-claim template is a lower-complexity alternative.",
+  "organization_specific_finding": "The intake assumes that synthetic or public documents may be used in the isolated read-only sandbox. The director owns the comparison and two analysts can check the originals. These conditions fit a moderate fast follower’s tolerance for reversible learning. Client exposure or operational reliance would change the consequences and scope.",
+  "evidence": [
+    {
+      "claim": "Confabulation warrants evaluation when a model produces factual claims.",
+      "source_or_reference": "S1, NIST AI 600-1, section 2.2",
+      "date_or_recency": "July 2024",
+      "evidence_type": "Government guidance",
+      "notes": "No accuracy rate, effect of retrieval or local time saving is quantified."
+    },
+    {
+      "claim": "Organizations determine acceptable risk in context.",
+      "source_or_reference": "S2, NIST AI RMF 1.0, section 1.2.2",
+      "date_or_recency": "January 2023",
+      "evidence_type": "Government guidance",
+      "notes": "Provides neither sandbox authorization nor deployment approval."
+    },
+    {
+      "claim": "The firm specifies a four-week shadow comparison, two trained analysts, a manual baseline, an isolated sandbox and assumed permission for synthetic or public documents.",
+      "source_or_reference": "B1, hypothetical practice intake, revision 1",
+      "date_or_recency": "2026-11-03 cutoff",
+      "evidence_type": "Classroom assumptions",
+      "notes": "USD 2,000 and stop criteria are proposed. No measured local outcomes are supplied."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "A practice advocate expects a faster first draft. A risk officer can reasonably expect citation checking to erase that gain. Time both paths through approval and count errors before and after review.",
+    "Novelty, peer pressure and prior effort are poor reasons to continue. Waiting for comprehensive deployment evidence would forfeit a comparatively cheap opportunity to learn inside the approved boundary."
+  ],
+  "confidence_and_uncertainty": "High confidence in a scoped comparison under the intake assumptions. Low confidence in deployment readiness. Comparative accuracy, analyst time, actual costs, independent diffusion evidence, current vendor assurances and applicable client-data requirements are unresolved.",
+  "value_opportunity_implication": "Compare analyst minutes per completed and checked brief, including setup, corrections, review and integration effort. Report both accuracy and cost alongside time so faster drafting alone cannot conceal additional reviewer work.",
+  "risk_governance_implication": "Keep human verification against originals mandatory for material claims. Confine drafts and logs to the sandbox and prohibit client delivery, client data and autonomous release. Refer training, incentives, workflow ownership and feedback candor to the Organizational Adoption Agent. The information-governance owner handles scope changes.",
+  "recommendation_management_implication": "BOUNDED_EXPERIMENT: The strongest driver is the opportunity to measure net workflow value reversibly. The practice director should run four weeks under a proposed USD 2,000 cap in the approved synthetic/public sandbox. Propose eight matched briefs spanning single- and multi-source tasks, alternating analyst and method across comparable briefs. Use identical review criteria on manual and assisted outputs. Both analysts check material claims against originals. Log active minutes, outlay, unsupported claims, citation mismatches, human/model disagreements and review failures by task and document type. Pause the experiment immediately for a material error escaping review, access outside scope or breach of the cap. At day 28 close the test and compare review-inclusive time and accuracy. Proposed continuation criteria are lower total time, no worse checked accuracy and compliance with all stops. A favorable small sample supports considering a further bounded test. A technical PoC alone could not answer the workflow question.",
+  "change_monitoring_triggers": [
+    "A material error escaping review reverses the test decision immediately. Record the cause, repair it and obtain independently reviewed retesting before resuming. The director and governance owner must also resolve any access or cost stop before restart.",
+    "At day 28 inspect between-brief variability, document mix, model/version drift and total costs. End the comparison if the manual path performs as well or better after review. A materially changed corpus or model requires a new comparison.",
+    "Any request for confidential data, client delivery or operational use requires separate evidence of permission, quality on representative material, effective controls and management acceptance."
+  ],
+  "abstention_or_more_information_needed": [
+    "No production or client-facing recommendation is supportable. Actual time, accuracy, control performance, sustained costs and applicable permissions for any broader use remain unknown."
+  ]
+}

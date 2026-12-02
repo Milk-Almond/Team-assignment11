@@ -1,0 +1,17 @@
+{
+  "case_id": "B",
+  "revision": "1",
+  "slot": "06_organizational",
+  "attempt": 1,
+  "expected_version": "team-subagent-6-v1.0.0",
+  "returned_version": "team-subagent-6-v1.0.0",
+  "status": "valid",
+  "reason": "Schema and exact specialist identity match.",
+  "operator": "Codex replay operator",
+  "runtime": "Codex pinned specialist session",
+  "recorded_utc": "2026-12-02T01:40:54+00:00",
+  "packet_sha256": "ac2b06820d2da60e428edf4123bda0b7baa51ac8c133db29d8e1cb9cc1070f19",
+  "raw": "attempts/06_organizational/1.raw",
+  "raw_sha256": "a73ba86ce14fa6bfd781cd365886a2390c818390fa2c1adce74a1e0c41f24877",
+  "origin": "Original Codex specialist output; one isolated session per specialist, variants shared within that session."
+}

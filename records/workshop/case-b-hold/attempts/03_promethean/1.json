@@ -1,0 +1,17 @@
+{
+  "case_id": "B-hold",
+  "revision": "1",
+  "slot": "03_promethean",
+  "attempt": 1,
+  "expected_version": "0.1.3-team",
+  "returned_version": "0.1.3-team",
+  "status": "qualified",
+  "reason": "Explicit abstention language; inspect scope and information requests.",
+  "operator": "Codex replay operator",
+  "runtime": "Codex pinned specialist session",
+  "recorded_utc": "2026-12-02T01:41:00+00:00",
+  "packet_sha256": "d9ebef0d4d49bbe3045283a896a6cfe4ec90b97c4d88e82222540a09939471fe",
+  "raw": "attempts/03_promethean/1.raw",
+  "raw_sha256": "81dd9ab7ebcb6a651b3b2034eb24135d78c0ab9e402b1f9986029b5258c6dc67",
+  "origin": "Original Codex specialist output; one isolated session per specialist, variants shared within that session."
+}

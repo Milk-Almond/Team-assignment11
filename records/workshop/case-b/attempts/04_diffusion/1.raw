@@ -1,0 +1,51 @@
+{
+  "agent": {
+    "name": "Emerging Technology Diffusion Agent",
+    "specialty": "Rogers diffusion, peer position and timing evidence",
+    "version": "1.0-team-synthesis"
+  },
+  "analytical_question": "Does the spread of retrieval-assisted drafting among comparable professional-services firms justify any timing pressure for an internal, analyst-reviewed comparison?",
+  "general_et_finding": "The register offers risk guidance for generative models and no representative observations of organizations using retrieval-assisted language models over time. Assignment to innovators, early adopters, early majority, late majority or laggards is indeterminate. NIST guidance exists, but its effect on spread is unmeasured.",
+  "application_finding": "For source-linked summaries of synthetic or public documents, relative advantage is an untested reduction in drafting and review time at comparable accuracy. Compatibility is plausible because the proposed workflow retains analyst checks against originals. Observe how those checks fit existing work. Complexity may increase when analysts must trace or repair unsupported claims. Record review steps and analyst minutes. Trialability is plausible for a shadow comparison and has not been demonstrated. Observability could come from paired time records and checks of material claims. No such results are supplied.",
+  "organization_specific_finding": "The relevant peer unit is a professional-services firm that sustains this specific internal, human-checked workflow. The register supplies neither a count of eligible peer firms nor the number using it over a defined interval. Peer stage is indeterminate. The firm's moderate fast-follower posture describes its tolerance for a reversible experiment. Its manual baseline, trained analysts and isolated sandbox give it a way to learn locally within the assumed permission.",
+  "evidence": [
+    {
+      "claim": "Confabulation warrants evaluation when analyst-reviewed drafts are compared with a manual baseline.",
+      "source_or_reference": "S1",
+      "date_or_recency": "NIST publication July 2024, included at the 2026-11-03 cutoff.",
+      "evidence_type": "Government risk guidance",
+      "notes": "No adoption sample, local error frequency or measured productivity result."
+    },
+    {
+      "claim": "Organizational context affects risk tolerance.",
+      "source_or_reference": "S2",
+      "date_or_recency": "NIST publication January 2023, included at the 2026-11-03 cutoff.",
+      "evidence_type": "Government risk framework",
+      "notes": "No peer diffusion observations or local decision authority."
+    },
+    {
+      "claim": "The intake assumes two trained analysts and sandbox permission for synthetic or public documents. It proposes four weeks and a USD 2,000 cap.",
+      "source_or_reference": "B1",
+      "date_or_recency": "Hypothetical case revision 1 at 2026-11-03. No empirical observation period.",
+      "evidence_type": "Scenario assumptions and proposed limits",
+      "notes": "Geography unspecified. Units are analysts, elapsed weeks and US dollars for one hypothetical firm. These are design inputs. There is no observed trial or peer sample."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "Human checking could consume the time saved in drafting. Source links alone do not establish claim accuracy.",
+    "Neither individual use, seat purchases nor product availability measures the number of firms sustaining this workflow. Peer leadership and ecosystem effects are unobserved."
+  ],
+  "confidence_and_uncertainty": "High confidence that the register cannot place the peer cohort on a diffusion curve. Performance, repeatability and time saved after review are unknown.",
+  "value_opportunity_implication": "A paired comparison could show where analysts gain or lose time and whether both methods produce equally supportable material claims.",
+  "risk_governance_implication": "Keep inputs synthetic or public, drafts internal, and conclusions outside operational and client workflows. Check all material claims against the originals.",
+  "recommendation_management_implication": "There is no evidence of peer pressure to accelerate. Under the assumed sandbox permission the practice director can consider the four-week comparison now. Specify the baseline and review measures before collecting data. The Adoption Agent retains the final adoption recommendation.",
+  "change_monitoring_triggers": [
+    "Reassess paired time and accuracy at day 28 if the comparison proceeds.",
+    "Stop earlier for a material error escaping review, access outside scope or breach of the spending cap.",
+    "Update peer-stage analysis if dated, representative evidence identifies eligible professional-services firms and sustained use of this workflow."
+  ],
+  "abstention_or_more_information_needed": [
+    "Abstain from assigning a peer category or market share. Obtain a dated cohort definition, geography, period and firm-level usage counts.",
+    "Obtain matched drafting and review times, errors found and errors escaping review before claiming local advantage."
+  ]
+}

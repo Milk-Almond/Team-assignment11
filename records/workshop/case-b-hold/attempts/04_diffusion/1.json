@@ -1,0 +1,17 @@
+{
+  "case_id": "B-hold",
+  "revision": "1",
+  "slot": "04_diffusion",
+  "attempt": 1,
+  "expected_version": "1.0-team-synthesis",
+  "returned_version": "1.0-team-synthesis",
+  "status": "qualified",
+  "reason": "Explicit abstention language; inspect scope and information requests.",
+  "operator": "Codex replay operator",
+  "runtime": "Codex pinned specialist session",
+  "recorded_utc": "2026-12-02T01:41:00+00:00",
+  "packet_sha256": "953a67134956229037b8d1577feddc1721a90767c78088e9be2206bc26adc208",
+  "raw": "attempts/04_diffusion/1.raw",
+  "raw_sha256": "dee3bd642a967b3dd3e623ad57c5874d9c55993779d8097089dc2ace5a697a02",
+  "origin": "Original Codex specialist output; one isolated session per specialist, variants shared within that session."
+}

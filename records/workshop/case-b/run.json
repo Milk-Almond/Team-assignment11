@@ -1,0 +1,82 @@
+{
+  "version": "lab11-rc2",
+  "case_id": "B",
+  "revision": "1",
+  "files": {
+    "case.json": "2a242de8ab59a27a67982a04cc240ffbf2942c20aefd16faaadb037af1c4c411",
+    "evidence.md": "9eaef8537b4847bd16b7988ca03cdfdb472fa66cc5d249e787eee9adeb15588e",
+    "routing.json": "2f3745d167f319f862960da6574f27e17e4ad5df39e426f8c53f869f0f217cfd",
+    "packets/01_creation.txt": "e6236c61ee6ae5ad6a614432ea1208e162aeeedcbd5bac1437a5b8463146f159",
+    "packets/02_innovation.txt": "4c1442b0657df05caa487ae46eb9a7c1d4e1ffa11f788dcfaf677db0bfbdd501",
+    "packets/03_promethean.txt": "fc9a1f98301d6877c32ab324e05209b0469094842af8850f9b2581b5d10f49a2",
+    "packets/04_diffusion.txt": "e5ce0d95390e84fe5b1ce919d19c0180497df74ab05b98c32b3168ec86a2c44b",
+    "packets/05_adoption.txt": "2dd960b4dd538c5fcd14eef714296e355fa9abd2eedfc458fadc2631da329743",
+    "packets/06_organizational.txt": "ac2b06820d2da60e428edf4123bda0b7baa51ac8c133db29d8e1cb9cc1070f19",
+    "packets/07_landscape.txt": "987d1907a6c2e052cfa52fd861597d734a22bde08962f9a6be4c8cef8abe2b33"
+  },
+  "experts": {
+    "01_creation": {
+      "agent": {
+        "name": "Emerging Technology Creation Agent",
+        "specialty": "Technology creation, capability lineage, recombination, and contextual historical interpretation",
+        "version": "team-1.0.0"
+      },
+      "source_commit": "42133eef1c180b4280647b70ed57f9d2ec2b2e20",
+      "packet": "packets/01_creation.txt"
+    },
+    "02_innovation": {
+      "agent": {
+        "name": "Innovation Classification Agent",
+        "specialty": "invention, innovation, commercialization, and contextual significance",
+        "version": "lab4-team-approved-v1.0"
+      },
+      "source_commit": "699c8bc9fe3b309df4e5e6908d3ece48ba128256",
+      "packet": "packets/02_innovation.txt"
+    },
+    "03_promethean": {
+      "agent": {
+        "name": "Team Promethean Classification Agent",
+        "specialty": "Technological significance and anti-hype discipline",
+        "version": "0.1.3-team"
+      },
+      "source_commit": "2f4c1910a4ef6c7d22e2fcbfee018f93aecb10ff",
+      "packet": "packets/03_promethean.txt"
+    },
+    "04_diffusion": {
+      "agent": {
+        "name": "Emerging Technology Diffusion Agent",
+        "specialty": "Rogers diffusion, peer position and timing evidence",
+        "version": "1.0-team-synthesis"
+      },
+      "source_commit": "1cb931b0bc432e06b0fe0fdb1873ada0141d648c",
+      "packet": "packets/04_diffusion.txt"
+    },
+    "05_adoption": {
+      "agent": {
+        "name": "Team Emerging Technology Adoption Agent",
+        "specialty": "Bounded contextual adoption action and reversal conditions",
+        "version": "1.2-team-review"
+      },
+      "source_commit": "5956c905e1ce7c00ab3a34f673361d021f8dce70",
+      "packet": "packets/05_adoption.txt"
+    },
+    "06_organizational": {
+      "agent": {
+        "name": "Organizational Adoption Agent",
+        "specialty": "Organizational readiness and sustainment",
+        "version": "team-subagent-6-v1.0.0"
+      },
+      "source_commit": "129d42cc5ddcb8555f8ef128b9d60fd565b56bb7",
+      "packet": "packets/06_organizational.txt"
+    },
+    "07_landscape": {
+      "agent": {
+        "name": "Team Emerging Technology Landscape Agent",
+        "specialty": "Current landscape intelligence, alternatives, dependencies and monitoring",
+        "version": "lab09-landscape-v1.0.0-rc1"
+      },
+      "source_commit": "22c74bbaa573a70eb32d04f205552250a6ee1431",
+      "packet": "packets/07_landscape.txt"
+    }
+  }
+}

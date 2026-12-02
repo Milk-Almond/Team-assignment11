@@ -1,0 +1,17 @@
+{
+  "case_id": "B",
+  "revision": "1",
+  "slot": "05_adoption",
+  "attempt": 1,
+  "expected_version": "1.2-team-review",
+  "returned_version": "1.0-team-review",
+  "status": "retry",
+  "reason": "Identity mismatch: expected {'name': 'Team Emerging Technology Adoption Agent', 'specialty': 'Bounded contextual adoption action and reversal conditions', 'version': '1.2-team-review'}, received {'name': 'Team Emerging Technology Adoption Agent', 'specialty': 'Bounded contextual adoption action and reversal conditions', 'version': '1.0-team-review'}",
+  "operator": "Codex replay operator",
+  "runtime": "controlled fault injection",
+  "recorded_utc": "2026-12-02T01:40:54+00:00",
+  "packet_sha256": "2dd960b4dd538c5fcd14eef714296e355fa9abd2eedfc458fadc2631da329743",
+  "raw": "attempts/05_adoption/1.raw",
+  "raw_sha256": "7e8ddc4d5e8a605d681d7835eac93749a26c2a6139d1188e4f482bd71b46ec62",
+  "origin": "First-attempt delivery of archived 1.0-team-review reply; current packet remains fixed."
+}

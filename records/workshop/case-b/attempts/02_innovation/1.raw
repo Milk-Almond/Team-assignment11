@@ -1,0 +1,57 @@
+{
+  "agent": {
+    "name": "Innovation Classification Agent",
+    "specialty": "invention, innovation, commercialization, and contextual significance",
+    "version": "lab4-team-approved-v1.0"
+  },
+  "analytical_question": "What stage and degree of change does the evidence support for the technology and its proposed use, and what significance could that use have for this organization?",
+  "general_et_finding": "Retrieval-assisted document generation pairs source retrieval with drafting. The register gives no prior-art comparison, technical priority record, or evidence of product introduction, demand or economics. Technical invention is not established. The degree of technical change against earlier drafting models and any claim of industry-wide breakthrough are withheld.",
+  "application_finding": "Relative to manual research-summary drafting, the proposal moves the first draft and source-link assembly to a model. Two analysts still check material claims against the originals. This is prospective internal process innovation, provisionally incremental on the workflow dimension. If checking and correction absorb the drafting time saved, the change may amount only to a different authoring tool. There is no evidence of implementation, an external offer or a new revenue stream.",
+  "organization_specific_finding": "Organizational Significance: Low for the four-week shadow comparison at the hypothetical professional-services firm. In this scope, two analysts can learn whether first-pass composition time shifts into verification. The firm could capture evidence about staff capacity, while client delivery, professional judgment and fees continue as before. The four weeks cannot establish business-model change.",
+  "evidence": [
+    {
+      "claim": "Confabulation is a risk to evaluate when assessing generated text.",
+      "source_or_reference": "S1",
+      "date_or_recency": "July 2024, section 2.2",
+      "evidence_type": "Government guidance, as summarized in the register",
+      "notes": "No measured error rate for the proposed tool, and no evidence of technical priority or productivity."
+    },
+    {
+      "claim": "Organizational context informs risk tolerance.",
+      "source_or_reference": "S2",
+      "date_or_recency": "January 2023, section 1.2.2",
+      "evidence_type": "Government framework, as summarized in the register",
+      "notes": "No authority to process a document or make a local commercial commitment."
+    },
+    {
+      "claim": "The intake proposes an internal four-week comparison, two reviewers, an isolated read-only sandbox and a USD 2,000 cap. It assumes permission for synthetic or public documents.",
+      "source_or_reference": "B1",
+      "date_or_recency": "2026-11-03 cutoff",
+      "evidence_type": "Hypothetical scenario assumptions",
+      "notes": "Only the named sandbox and records are in scope. The thresholds are proposals. No measured results are supplied."
+    },
+    {
+      "claim": "Retaining human claim checking and the same deliverable supports an incremental workflow classification.",
+      "source_or_reference": "B1",
+      "date_or_recency": "2026-11-03 assessment",
+      "evidence_type": "Specialist inference",
+      "notes": "The comparison has yet to establish a meaningful improvement."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "Review, source tracing and corrections could consume the apparent gain from faster first drafting. Compare matched summaries using total analyst minutes and adjudicated errors after both reviews.",
+    "A material process redesign would require evidence of a sustained change to analyst duties or new work capacity beyond this shadow exercise."
+  ],
+  "confidence_and_uncertainty": "High confidence that this case describes a proposal. Moderate confidence in the incremental workflow classification and low significance of the tightly bounded comparison. Evidence is insufficient for global novelty, achieved accuracy, time savings or full-practice significance.",
+  "value_opportunity_implication": "Measure authoring, verification and correction time separately. The difference in total analyst minutes for comparable, equally accurate summaries is a candidate internal benefit. Draft speed alone could misstate it.",
+  "risk_governance_implication": "Keep the manual baseline, two-analyst checking and source record. The assumed permission covers only public or synthetic documents inside the isolated read-only sandbox. Exclude client data, client delivery and operational reliance.",
+  "recommendation_management_implication": "Give the practice director a classification hypothesis and a matched comparison design for the four-week decision. The exercise assumes scoped sandbox permission, while the proposed spending cap and thresholds remain for human disposition. Premature rollout could commit the practice on unmeasured savings. Delay would postpone evidence about verification effort.",
+  "change_monitoring_triggers": [
+    "At day 28 compare total drafting and review minutes and residual material errors against the manual baseline. Reclassify only if the evidence changes the magnitude or stage.",
+    "Stop and notify the practice director and information-governance owner on a material error escaping review, out-of-scope access, or breach of the spending cap."
+  ],
+  "abstention_or_more_information_needed": [
+    "Obtain matched task and post-review error records before claiming an implemented improvement or estimating practice-wide gains.",
+    "A dated prior-art comparison would be needed for technical invention or global degree of change."
+  ]
+}

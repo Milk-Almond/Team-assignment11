@@ -1,0 +1,56 @@
+{
+  "agent": {
+    "name": "Innovation Classification Agent",
+    "specialty": "invention, innovation, commercialization, and contextual significance",
+    "version": "lab4-team-approved-v1.0"
+  },
+  "analytical_question": "What stage and degree of change does the evidence support for the technology and its proposed use, and what significance could that use have for this organization?",
+  "general_et_finding": "Retrieval-assisted document generation pairs source retrieval with drafting. The register gives no prior-art comparison, technical priority record, or evidence of product introduction, demand or economics. Technical invention is not established. The degree of technical change against earlier drafting models and any claim of industry-wide breakthrough are withheld.",
+  "application_finding": "Relative to manual research-summary drafting, the proposal moves the first draft and source-link assembly to a model. Two analysts still check material claims against the originals. This is prospective internal process innovation, provisionally incremental on the workflow dimension. If checking and correction absorb the drafting time saved, the change may amount only to a different authoring tool. There is no evidence of implementation, an external offer or a new revenue stream.",
+  "organization_specific_finding": "Organizational Significance: Low, conditional on permission for the four-week shadow comparison at this hypothetical professional-services firm. It could generate evidence about drafting and verification effort for two analysts. No change to client delivery, fees or staffing has occurred. The information-governance owner has not confirmed permission for the proposed inputs, so there is no authorized operating change to classify.",
+  "evidence": [
+    {
+      "claim": "Confabulation is a risk to evaluate when assessing generated text.",
+      "source_or_reference": "S1",
+      "date_or_recency": "July 2024, section 2.2",
+      "evidence_type": "Government guidance, as summarized in the register",
+      "notes": "No measured error rate for the proposed tool, and no evidence of technical priority or productivity."
+    },
+    {
+      "claim": "Organizational context informs risk tolerance.",
+      "source_or_reference": "S2",
+      "date_or_recency": "January 2023, section 1.2.2",
+      "evidence_type": "Government framework, as summarized in the register",
+      "notes": "No authority to process a document or make a local commercial commitment."
+    },
+    {
+      "claim": "The isolated read-only sandbox, two trained analysts and four-week period are scenario assumptions. Permission even for synthetic or public documents is unconfirmed. The spending cap is proposed.",
+      "source_or_reference": "B1",
+      "date_or_recency": "2026-11-03 cutoff",
+      "evidence_type": "Hypothetical scenario assumptions",
+      "notes": "No governance disposition or measured outcomes are supplied."
+    },
+    {
+      "claim": "Analyst review and an unchanged internal deliverable suggest an incremental workflow change if the evaluation becomes permissible.",
+      "source_or_reference": "B1",
+      "date_or_recency": "2026-11-03 assessment",
+      "evidence_type": "Specialist inference",
+      "notes": "Prospective classification does not authorize access."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "A tooling substitution without meaningful benefit is plausible. Separate first-draft minutes from verification and correction, then compare total effort for work meeting the same accuracy standard."
+  ],
+  "confidence_and_uncertainty": "High confidence that implementation and permission are unestablished. Moderate confidence in the conditional incremental classification. No basis for judging technical priority, actual local benefit or broader commercial significance.",
+  "value_opportunity_implication": "The analysts can specify a manual comparison and an error-adjudication rubric before sandbox access. If permission is granted, comparable summaries could show whether the firm gains analyst capacity after review costs.",
+  "risk_governance_implication": "Do not process documents in the sandbox pending an explicit information-governance disposition covering the inputs and access. A public or synthetic label does not resolve this missing decision. Any later comparison excludes client material, client delivery and operational reliance.",
+  "recommendation_management_implication": "Refer the outstanding permission to the information-governance owner. The practice director can prepare the design and proposed USD 2,000 cap pending that decision. Unauthorized early use creates disclosure exposure. Delay in agreeing the rubric would also delay a meaningful comparison following clearance.",
+  "change_monitoring_triggers": [
+    "Reassess first on the governance owner's documented permission, conditions or refusal. No test clock starts from the proposed date alone.",
+    "If a four-week run is authorized, review both analysts' total minutes and residual errors at day 28. Stop earlier for a material error escaping review, out-of-scope access or a breached spending cap."
+  ],
+  "abstention_or_more_information_needed": [
+    "Obtain the information-governance owner's explicit disposition before any sandbox use.",
+    "Obtain manual comparison and post-review outcomes before claiming an implemented improvement. Technical novelty also lacks prior-art evidence."
+  ]
+}

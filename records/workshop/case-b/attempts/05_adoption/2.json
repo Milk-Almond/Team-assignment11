@@ -1,0 +1,17 @@
+{
+  "case_id": "B",
+  "revision": "1",
+  "slot": "05_adoption",
+  "attempt": 2,
+  "expected_version": "1.2-team-review",
+  "returned_version": "1.2-team-review",
+  "status": "valid",
+  "reason": "Schema and exact specialist identity match.",
+  "operator": "Codex replay operator",
+  "runtime": "Codex pinned specialist session",
+  "recorded_utc": "2026-12-02T01:40:54+00:00",
+  "packet_sha256": "2dd960b4dd538c5fcd14eef714296e355fa9abd2eedfc458fadc2631da329743",
+  "raw": "attempts/05_adoption/2.raw",
+  "raw_sha256": "bd19168a035a9564f27eb9ef98a4fa39fba257cadb6f858bcac70e8b8a1db06a",
+  "origin": "Original Codex specialist output; one isolated session per specialist, variants shared within that session."
+}

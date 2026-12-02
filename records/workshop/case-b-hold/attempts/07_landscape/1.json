@@ -1,0 +1,17 @@
+{
+  "case_id": "B-hold",
+  "revision": "1",
+  "slot": "07_landscape",
+  "attempt": 1,
+  "expected_version": "lab09-landscape-v1.0.0-rc1",
+  "returned_version": "lab09-landscape-v1.0.0-rc1",
+  "status": "valid",
+  "reason": "Schema and exact specialist identity match.",
+  "operator": "Codex replay operator",
+  "runtime": "Codex pinned specialist session",
+  "recorded_utc": "2026-12-02T01:41:00+00:00",
+  "packet_sha256": "085a54e6b0c8fc438b6b7b29c2756ce63491ddae47d13da0c01e077ee9af4882",
+  "raw": "attempts/07_landscape/1.raw",
+  "raw_sha256": "3e16ad0ed06b2ffbc2944fcdfcd4dd48adc587dc8df46b98f2bad53cb25a58a9",
+  "origin": "Original Codex specialist output; one isolated session per specialist, variants shared within that session."
+}
