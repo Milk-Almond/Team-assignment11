@@ -1,0 +1,51 @@
+{
+  "agent": {
+    "name": "Organizational Adoption Agent",
+    "specialty": "Organizational readiness and sustainment",
+    "version": "team-subagent-6-v1.0.0"
+  },
+  "general_et_finding": "A retrieval-assisted language model can present a draft alongside source material. Confabulation remains an evaluation risk (S1). An organization needs a way to detect and resolve unsupported statements before it can rely on a draft. Local staffing changes the effectiveness of that control, not the underlying technology.",
+  "application_finding": "For source-linked internal summaries from synthetic or public documents, a link gives the two analysts something to check. It does not establish that the cited passage supports the claim. The relevant comparison pairs manual and assisted work on comparable documents, counts time through both analysts’ checks and corrections, and assesses the accuracy of the reviewed result. No measured gain is supplied.",
+  "analytical_question": "Can the practice director govern and staff the proposed four-week, internal-only shadow comparison, and when should the decision be revisited?",
+  "value_opportunity_implication": "A paired comparison could show whether drafting saves analyst time after charging both verification and rework. Retain manual drafting if review-inclusive time or reviewed accuracy fails the director’s agreed criteria. An efficiency estimate from shadow work would apply only to the tested scope.",
+  "organization_specific_finding": "Dominant unknown: who can immediately suspend the comparison and who covers an incident in that person’s absence. A director responsible for the comparison may still lack delegated authority to halt access when an error or scope breach is detected. Leadership/sponsorship: Partial (high) — the director owns the comparison subject to information-governance approval; pilot acceptance and delegation are undocumented. | Skills/training: Partial (high) — two trained analysts are identified; neither’s ability to detect, correct and escalate a material error under timed review has been demonstrated. Analysts supply exercise records. | Process/workflow: Partial (high) — the two checks and manual baseline are specified; the director needs a tested exception handoff and evidence that rejected drafts stay internal. | Infrastructure/data: Strength for the proposed input scope (moderate residual risk) — B1 assumes permitted synthetic/public inputs in an isolated read-only sandbox. Information governance should check the actual input list and output path before entry. | Resources/budget: Partial (high) — four weeks and a proposed USD 2,000 cap are defined; protected review hours, spending approval and cost monitoring are undocumented. Director to confirm. | Governance/risk: Partial (high) — input permission is assumed for this exercise, with explicit restrictions on delivery and reliance. Final pilot disposition and incident handling fall to the director and information-governance owner. | Culture/change: Unknown (moderate) — openness to experimentation does not establish willingness to record slow reviews or challenge claims. Director to solicit analyst feedback. | Operating ownership: Unknown (critical) — director coordinates, but named stop authority, backup and incident cover are unverified. Director and information-governance owner to establish who may act.",
+  "evidence": [
+    {
+      "claim": "Confabulation is an evaluation risk.",
+      "source_or_reference": "S1",
+      "date_or_recency": "July 2024, included in the 2026-11-03 register",
+      "evidence_type": "External government guidance, NIST AI 600-1 §2.2",
+      "notes": "Does not quantify errors or savings on these documents."
+    },
+    {
+      "claim": "Risk tolerance depends on organizational context.",
+      "source_or_reference": "S2",
+      "date_or_recency": "January 2023, included in the 2026-11-03 register",
+      "evidence_type": "External government guidance, NIST AI RMF 1.0 §1.2.2",
+      "notes": "The local governance owner and director must resolve permissible use and acceptance criteria."
+    },
+    {
+      "claim": "The exercise assumes the restricted inputs are permitted and describes two trained analysts, a manual baseline, an isolated read-only sandbox and a proposed spending cap.",
+      "source_or_reference": "B1",
+      "date_or_recency": "Case intake as of 2026-11-03",
+      "evidence_type": "Hypothetical organizational intake",
+      "notes": "The intake does not document pilot sign-off, delegated stop authority, representative reviewer performance or actual savings."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "The bounded setting, two trained analysts and manual fallback favor a reversible comparison. They do not establish who may stop it or whether review works under the time available.",
+    "No organization-specific outcome measurements, protected-hours schedule or signed budget are supplied. An omitted record does not prove denial."
+  ],
+  "confidence_and_uncertainty": "High confidence that the evidence does not yet justify starting. Reviewer performance, stop delegation, actual review time and comparative quality remain unknown.",
+  "risk_governance_implication": "The director should keep the manual workflow authoritative. Escalate out-of-scope access or attempted delivery to information governance and secure the affected draft. Sandbox input permission does not confer release or operational-use authority.",
+  "recommendation_management_implication": "REQUEST EVIDENCE — bounded pilot. Withhold the four-week internal shadow comparison pending entry evidence; preparation can continue. 1. P0, before entry: because stop rights and backup are undocumented, the director and information-governance owner should sign a scope/delegation and incident contact sheet and rehearse a stop and return to manual drafting. This establishes an enforceable intervention. 2. P0, before scheduling: because reviewer proficiency and protected time are unverified, the two analysts should separately complete a representative error-seeded exercise; the director should retain detection, correction, escalation and elapsed-time records plus an agreed review rota. This establishes workable review coverage. 3. P0, at the start decision: because the cap and evaluation rules remain proposals, the director should obtain the governance disposition, confirm the budget and internal-only output path, then sign the matched-document protocol with quality and total-time criteria. Completion of all three gates permits the director to decide on the restricted pilot. 4. P1, at day 28: the director should reconcile paired accuracy, time, spend, exceptions and analyst feedback to decide whether the experiment yielded a repeatable benefit.",
+  "change_monitoring_triggers": [
+    "If a material error escapes review, access goes outside scope, or an adopted spending cap is breached, the designated stop owner should suspend comparison work immediately, retain the record, notify information governance and revert to manual drafting.",
+    "If reviewer coverage, sources or routing change, pause affected work for the director and governance owner to reassess. At day 28 the director reviews completed pairs and all incidents; extension or broader use needs a fresh decision."
+  ],
+  "abstention_or_more_information_needed": [
+    "Which named person and backup can stop work and access? Can the director and information-governance owner supply the delegation, incident path and rehearsal record before the pilot decision?",
+    "Can each analyst supply a timed seeded-review record showing detection, source-based correction and escalation, and can the director protect hours for both reviews? These determine whether the proposed control can work.",
+    "Can the director supply the authorized cap, criteria, monitoring assignment and governance acknowledgment of the internal-only workflow before starting?"
+  ]
+}

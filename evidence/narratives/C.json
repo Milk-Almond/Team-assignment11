@@ -1,0 +1,51 @@
+{
+  "proposed_action": {
+    "text": "Commission desk-based benchmark and facilities planning. Withhold benchmark execution, vendor ranking and procurement. Landscape failed twice, so the system cannot supply its comparison.",
+    "references": [
+      "05_adoption/C1",
+      "06_organizational/C1"
+    ]
+  },
+  "general": {
+    "text": "The historical AWS release compares a hosted accelerator with named AWS instances. That vendor comparison gives no measured performance or total cost for this firm.",
+    "references": [
+      "04_diffusion/S3",
+      "05_adoption/S3"
+    ]
+  },
+  "application": {
+    "text": "Compare an approved hosted option with feasible on-premises configurations using the same representative workload, quality targets and concurrency. No local benchmark was supplied.",
+    "references": [
+      "01_creation/C1",
+      "06_organizational/C1"
+    ]
+  },
+  "organization": {
+    "text": "The hypothetical firm has limited power and cooling capacity. A measured configuration-specific envelope, permission for representative data, staffing and cost ceilings are unresolved.",
+    "references": [
+      "06_organizational/C1"
+    ]
+  },
+  "tradeoff_and_dissent": {
+    "text": "Creation proposes a 12-week benchmark. Adoption and Organizational Adoption withhold execution until access and site gates are verified. Losing the Landscape comparison makes an ownership choice less defensible.",
+    "references": [
+      "01_creation/C1",
+      "05_adoption/C1",
+      "06_organizational/C1"
+    ]
+  },
+  "fallback": {
+    "text": "Continue current controlled access. Do not upload proprietary data, choose a provider, or infer procurement savings from the vendor claim. Request independent, workload-matched comparison evidence.",
+    "references": [
+      "05_adoption/S3",
+      "06_organizational/C1"
+    ]
+  },
+  "reopen": {
+    "text": "The executive sponsor should reconvene with facilities, finance and information governance when measurements, independent comparison data, quotes, workload definition and written permissions are available.",
+    "references": [
+      "05_adoption/C1",
+      "06_organizational/C1"
+    ]
+  }
+}

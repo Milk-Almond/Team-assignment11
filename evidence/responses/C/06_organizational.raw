@@ -1,0 +1,45 @@
+{
+  "agent": {
+    "name": "Organizational Adoption Agent",
+    "specialty": "Organizational readiness and sustainment",
+    "version": "team-subagent-6-v1.0.0"
+  },
+  "analytical_question": "Can the sponsor govern and sustain a 12-week comparison of compute access and facilities requirements before deciding on on-premises accelerator ownership or controlled hosting?",
+  "general_et_finding": "Accelerator access can be purchased as equipment or obtained through a hosted service. The evidence here concerns one historical cloud offering. AWS’s launch comparison is insufficient to determine the staffing, power, software support or economics of operating the company’s workload. Organizational constraints do not determine accelerator maturity.",
+  "application_finding": "Searching and summarizing proprietary research, quality and regulatory documents requires approved data handling and employee review of consequential outputs. Compute evaluation should use a representative retrieval and generation workload, including its concurrency, latency, software-porting effort and review burden. Performance on the AWS launch comparison cannot establish this application’s results.",
+  "organization_specific_finding": "Dominant unknown: there is no verified benchmark workload and load envelope against which the facilities and platform teams can determine usable capacity. An unrepresentative test could look affordable while understating peak power, delay, review effort and cost. Leadership/sponsorship: Partial (high) — an executive sponsor owns the decision with facilities, finance and information-governance review; no procurement authority is supplied. | Skills/training: Partial (high) — the small platform team has strong CUDA experience and limited ROCm experience. Porting effort and employee reviewers’ detection, correction and escalation competence need measurement; proposed leads are platform and quality. | Process/workflow: Partial (high) — employee review is mandatory; workload selection, review coverage and recovery from a bad summary are undocumented. Research and quality leads are proposed owners. | Infrastructure/data: Partial (critical) — an on-premises data center exists, spare power is limited and production liquid cooling is absent. Facilities must confirm safe capacity for the specific test configuration; information governance must decide which test data can enter each environment. | Resources/budget: Unknown (high) — pilot staff hours, spending authority, quotes, upgrade costs and recurring support coverage are unverified. Finance and platform operations should distinguish pilot costs from three-year ownership. | Governance/risk: Partial (high) — competitive bidding and human review are required; permission to process IP in a hosted benchmark, incident coverage and risk acceptance are undocumented. Information governance and procurement should supply their dispositions. | Culture/change: Unknown (moderate) — conservative sponsorship is stated; reviewer availability, staff feedback and willingness to report bad summaries are unmeasured. Proposed quality lead to obtain input. | Operating ownership: Unknown (critical) — no delegated stop owner, incident backup or ongoing service-control owner is identified. Executive sponsor should secure written assignments before execution.",
+  "evidence": [
+    {
+      "claim": "AWS reported a 30–40% price-performance advantage for Trainium2 over its EC2 P5e and P5en instances.",
+      "source_or_reference": "S3",
+      "date_or_recency": "Launch announcement 2024-12-03, evidence cutoff 2026-11-17",
+      "evidence_type": "Historical, first-party vendor comparison",
+      "notes": "Different hardware and workloads may behave differently. The announcement establishes no current independent pricing or local performance."
+    },
+    {
+      "claim": "The company has limited spare power, no production liquid cooling, a small CUDA-experienced platform team, and limited ROCm experience. No approved production workload, measured concurrency, quote or upgrade estimate is supplied.",
+      "source_or_reference": "C1",
+      "date_or_recency": "Hypothetical intake as of 2026-11-17",
+      "evidence_type": "Scenario assumptions",
+      "notes": "The concrete facilities constraint applies to hardware that needs that capability. The intake does not establish that every benchmark or hosted configuration is infeasible."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "Existing infrastructure and CUDA skills can reduce some setup work, but they do not establish safe capacity, available personnel or total cost.",
+    "A controlled hosted environment could avoid some site constraints. Neither proprietary-data clearance nor a comparable current quote is supplied. The packet contains no independent comparator."
+  ],
+  "confidence_and_uncertainty": "High confidence a purchase or a live proprietary-workload pilot lacks sufficient evidence. Confidence is low concerning the eventual ownership choice, usable performance and whether the proposed pilot can fit available staff and capacity.",
+  "value_opportunity_implication": "A matched benchmark could identify where lower infrastructure burden, software compatibility or on-premises control changes the cost per reviewed task. Compare access and porting costs, reviewer effort, facilities changes, support and utilization over the proposed three-year life.",
+  "risk_governance_implication": "Use institutionally approved inputs for each test environment and separate benchmark outputs from regulated decisions. Information governance should decide hosted-data eligibility. Facilities should determine whether the specific test load fits its power and cooling envelope. Procurement retains the competitive-bid process.",
+  "recommendation_management_implication": "REQUEST EVIDENCE — 12-week benchmark and facilities-assessment pilot, limited to compute access. Begin desk-based workload definition and facilities discovery. Withhold benchmark execution, purchase and hosted processing of proprietary material pending applicable approvals. 1. P0, at design review: the proposed research/quality and platform leads should define a representative workload, manual baseline and concurrency scenarios, with governance marking permitted data for each venue. A signed protocol unlocks configuration selection. 2. P0, before load: facilities, platform operations and finance should confirm a configuration-specific load envelope or a permitted hosted option, protected staff, spending cap, named stop owner and incident backup. A signed test plan and tested shutdown/fallback unlock readiness review. 3. P0, before consequential-output testing: the proposed quality lead should show scheduled employee coverage and timed seeded-summary exercises covering detection, correction and escalation; the sponsor can then decide whether to authorize the benchmark within the approved boundaries. 4. P1, at week 12: platform and facilities should report matched results, demand sensitivity, porting and support effort, comparable price quotes and a three-year cost range. The sponsor can then decide whether to pursue competitive procurement within 12 months, continue permitted hosted access or defer.",
+  "change_monitoring_triggers": [
+    "Before each run, the proposed platform monitor checks approved data, workload, configuration and facilities limits. Pause and escalate to facilities or information governance for an exceeded limit, an outage, unauthorized data access, or an output entering a consequential workflow without review. Stop the benchmark and revert to existing document search and employee review.",
+    "Reassess if concurrency, software stack, cooling requirements, quote, data clearance or team coverage changes. At week 12 compare approved performance, quality, cost and workload targets. Ownership also requires recurring funding, operator cover and the required bids."
+  ],
+  "abstention_or_more_information_needed": [
+    "Can the research, quality and platform leads supply representative tasks, concurrency estimates or traces, matched comparison criteria and approved corpus classifications? These define what would make a benchmark informative.",
+    "Can facilities document the configuration-specific power/cooling envelope, and can information governance identify an allowed hosted test path if the site is unsuitable? These block selection of the test venue.",
+    "Which people have stop authority and backup coverage, who will review consequential outputs, and what do timed exercises and signed staffing and spending allocations show? The sponsor needs these for a start decision.",
+    "Can finance and procurement obtain comparable current bids, facilities upgrade estimates and a recurring operations plan? These block an ownership decision."
+  ]
+}

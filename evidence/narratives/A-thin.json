@@ -1,0 +1,48 @@
+{
+  "proposed_action": {
+    "text": "Prepare the comparison on paper. Hold powered testing and equipment commitments.",
+    "references": [
+      "05_adoption/C1",
+      "07_landscape/C1"
+    ]
+  },
+  "general": {
+    "text": "Safety guidance identifies questions for assessment. The restricted register contains no dated population observations. Diffusion abstains from stage, share and speed.",
+    "references": [
+      "04_diffusion/R4"
+    ]
+  },
+  "application": {
+    "text": "Compare stable tote placement, staff effort and interventions for the cart, wheeled option with handoff and humanoid. The register supplies no measured advantage.",
+    "references": [
+      "07_landscape/C1"
+    ]
+  },
+  "organization": {
+    "text": "The proposed director’s delegation, site access, operator competence and stop authority are unresolved.",
+    "references": [
+      "06_organizational/C1"
+    ]
+  },
+  "tradeoff_and_dissent": {
+    "text": "The proposed incremental workflow change and the absence of a defensible general significance or diffusion classification can coexist. The guides offer no evidence of peer pressure.",
+    "references": [
+      "02_innovation/C1",
+      "03_promethean/R4",
+      "04_diffusion/C1"
+    ]
+  },
+  "fallback": {
+    "text": "Retain the cart workflow. Seek permission before observation or powered testing.",
+    "references": [
+      "05_adoption/C1"
+    ]
+  },
+  "reopen": {
+    "text": "The proposed facilities director should reconvene after delegation, safety and access records and a comparator protocol are available. Request dated peer adoption histories to revisit diffusion.",
+    "references": [
+      "06_organizational/C1",
+      "04_diffusion/C1"
+    ]
+  }
+}

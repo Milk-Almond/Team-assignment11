@@ -1,0 +1,51 @@
+{
+  "agent": {
+    "name": "Team Emerging Technology Landscape Agent",
+    "specialty": "Current landscape intelligence, alternatives, dependencies and monitoring",
+    "version": "lab09-landscape-v1.0.0-rc1"
+  },
+  "analytical_question": "What comparison could establish a local advantage over conventional internal drafting within four weeks?",
+  "general_et_finding": "As of 2026-11-03, NIST identifies confabulation as a risk of generative AI. Source retrieval, drafting and verification of claims are distinct capabilities. The register contains no retrieval or drafting benchmark, product or supplier assessment, contract or pricing history, investment series, or deployment observations. It cannot distinguish announcement from availability, pilots or sustained use for any implementation. NIST supplies risk management guidance, without a finding on applicable law.",
+  "application_finding": "The job is an accurate internal summary whose material claims can be checked in the originals. Use manual analyst drafting as the baseline. A plausible substitute is a human-written summary assembled with document search and a source-linked template. Retrieval and source access are dependencies of the model-assisted option. Two-analyst review is a complement in every arm. Assign comparable document sets and briefs, apply the same claim-level acceptance criteria, and record total drafting, verification and correction time and cost per accepted summary, along with failed summaries and errors. If the simpler approach matches the model on time and accuracy, retain it. If accuracy declines, a faster first draft cannot justify further use.",
+  "organization_specific_finding": "The two analysts, manual baseline and isolated read-only sandbox are available in the hypothetical intake, but the information-governance owner has given no disposition for synthetic or public documents. Hold execution. The practice director can prepare the comparison design using descriptions of the work and should seek a written scope decision before any loading, retrieval or drafting in the sandbox.",
+  "evidence": [
+    {
+      "claim": "Confabulation requires evaluation of the support for generated claims.",
+      "source_or_reference": "S1",
+      "date_or_recency": "July 2024",
+      "evidence_type": "Government technical guidance",
+      "notes": "NIST AI 600-1 §2.2 identifies the hazard. It gives no error rate for retrieval-assisted summaries."
+    },
+    {
+      "claim": "Tolerance for residual error depends on organizational context.",
+      "source_or_reference": "S2",
+      "date_or_recency": "January 2023",
+      "evidence_type": "Government risk management framework",
+      "notes": "NIST AI RMF 1.0 §1.2.2 supplies a rationale for local decision criteria. The firm retains approval authority."
+    },
+    {
+      "claim": "The owner has not confirmed permission to use the proposed documents in the sandbox.",
+      "source_or_reference": "B1",
+      "date_or_recency": "Case B-hold revision 1, cutoff 2026-11-03",
+      "evidence_type": "Hypothetical local intake",
+      "notes": "Identifies the missing disposition, possible four-week window and proposed USD 2,000 cap. No local outcome is reported."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "The claim that source-linked AI drafts save analyst time remains untested. The evidence identifies a risk and a proposed workflow. Timed matched briefs, reviewed against originals, would test the narrower local claim.",
+    "The intake supplies no observations, service terms, prices or tested configuration. Four weeks of shadow results could inform another bounded decision, with limited transfer to other teams or workloads."
+  ],
+  "confidence_and_uncertainty": "High confidence that the current permission gap blocks execution. The timing and content of a governance decision and any net drafting benefit are unknown.",
+  "value_opportunity_implication": "Use the hold period to define a matched manual comparison and an accounting sheet for both analysts' work. No sandbox exposure is needed to agree what would count as a time saving.",
+  "risk_governance_implication": "Public or synthetic inputs still fall under the unresolved firm decision. No client data, client delivery or operational reliance is in scope. Obtain a documented data, access and handling disposition from the information-governance owner.",
+  "recommendation_management_implication": "Hold the shadow comparison now. The practice director may design the evaluation, seek written permission and submit the USD 2,000 cap as a team hypothesis for management approval. Reconsider execution on a positive disposition. If permission is denied or unresolved at day 28, retain manual drafting.",
+  "change_monitoring_triggers": [
+    "Practice director, on receipt of a written disposition and at day 28, determine whether the matched comparison can proceed within the approved scope and budget. If authorized and completed, compare review-inclusive time, accuracy and cost per accepted summary. Otherwise record the hold and continue manual drafting.",
+    "Information-governance owner, before first access and on changes in data class, service terms or configuration, document allowed use and restrictions. Hold or pause until scope is resolved.",
+    "Analysts and director, for each draft and spend update in any authorized trial, stop on a material error escaping review, access outside scope or a breached spending cap and refer the event to information governance."
+  ],
+  "abstention_or_more_information_needed": [
+    "Require an explicit governance disposition and an approved spending limit before execution.",
+    "Withhold supplier ranking, production use, purchase and any benefit estimate pending comparable local results and verified terms."
+  ]
+}

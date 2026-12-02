@@ -1,0 +1,50 @@
+{
+  "proposed_action": {
+    "text": "Defer the four-week shadow experiment. The director may prepare its protocol but must withhold processing until the information-governance owner records permission.",
+    "references": [
+      "05_adoption/B1",
+      "06_organizational/B1"
+    ]
+  },
+  "general": {
+    "text": "NIST identifies confabulation as an evaluation risk. The packet contains no measured local benefit and no representative peer adoption series.",
+    "references": [
+      "04_diffusion/S1",
+      "06_organizational/S1"
+    ]
+  },
+  "application": {
+    "text": "Use matched manual and assisted summaries. Count time spent checking and correcting source-linked claims. Proposed thresholds and the USD 2,000 cap are design inputs. Client delivery is outside scope.",
+    "references": [
+      "02_innovation/B1",
+      "06_organizational/B1"
+    ]
+  },
+  "organization": {
+    "text": "Only the permission assumption changed. Public or synthetic inputs remain outside the unconfirmed sandbox scope until the governance owner decides.",
+    "references": [
+      "06_organizational/B1"
+    ]
+  },
+  "tradeoff_and_dissent": {
+    "text": "The potential learning value is unchanged. Adoption and Organizational Adoption both withhold execution. Draft preparation on paper preserves some value while permission is unresolved.",
+    "references": [
+      "05_adoption/B1",
+      "06_organizational/B1"
+    ]
+  },
+  "fallback": {
+    "text": "Continue manual drafting; keep all drafts internal. A missing decision from the governance owner leaves the experiment on hold.",
+    "references": [
+      "05_adoption/B1",
+      "07_landscape/B1"
+    ]
+  },
+  "reopen": {
+    "text": "Reopen on written scope and access permission, then verify reviewer competence, coverage and the cap. Review status at day 28 if permission is still outstanding.",
+    "references": [
+      "06_organizational/B1",
+      "07_landscape/B1"
+    ]
+  }
+}

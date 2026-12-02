@@ -1,0 +1,47 @@
+{
+  "proposed_action": {
+    "text": "Request evidence and a human disposition. Two obsolete Adoption replies failed identity validation. There is no current Adoption verdict. Organizational Adoption independently withholds sandbox entry pending written permission.",
+    "references": [
+      "06_organizational/B1"
+    ]
+  },
+  "general": {
+    "text": "NIST identifies confabulation as an evaluation risk. The packet contains no measured local benefit and no representative peer adoption series.",
+    "references": [
+      "04_diffusion/S1",
+      "06_organizational/S1"
+    ]
+  },
+  "application": {
+    "text": "Use matched manual and assisted summaries. Count time spent checking and correcting source-linked claims. Proposed thresholds and the USD 2,000 cap are design inputs. Client delivery is outside scope.",
+    "references": [
+      "02_innovation/B1",
+      "06_organizational/B1"
+    ]
+  },
+  "organization": {
+    "text": "The governance owner has not confirmed permitted data or processing. The practice director can prepare an offline protocol.",
+    "references": [
+      "06_organizational/B1"
+    ]
+  },
+  "tradeoff_and_dissent": {
+    "text": "The missing Adoption judgment could change the timing and scope of any future experiment. Landscape sees potential value in a shadow comparison; readiness evidence and permission are still required. The reviewer owns this tradeoff.",
+    "references": [
+      "07_landscape/B1",
+      "06_organizational/B1"
+    ]
+  },
+  "fallback": {
+    "text": "Continue the manual process. Close the failed slot for this run. The operator must diagnose the stale identity before a separately versioned run.",
+    "references": [
+      "06_organizational/B1"
+    ]
+  },
+  "reopen": {
+    "text": "Obtain the governance owner’s written decision and evidence of review coverage. Ask the operator for a validated current Adoption output in a new run before any expansion of scope.",
+    "references": [
+      "06_organizational/B1"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "proposed_action": {
+    "text": "Design a comparison. Prioritize the staff-cart baseline once observation is permitted. Defer a powered humanoid trial.",
+    "references": [
+      "05_adoption/C1",
+      "07_landscape/C1"
+    ]
+  },
+  "general": {
+    "text": "The GXO agreement followed a pilot. It establishes one industrial use. Promethean gives a provisional breakthrough interpretation and retains incremental automation as a credible alternative.",
+    "references": [
+      "03_promethean/R1",
+      "04_diffusion/R1"
+    ]
+  },
+  "application": {
+    "text": "Compare a staff cart, a wheeled robot with human handoff and the humanoid on stable placement on the assigned shelf. Count recovery and supervision time.",
+    "references": [
+      "07_landscape/C1"
+    ]
+  },
+  "organization": {
+    "text": "The proposed NYU stockroom, accountable operator, funding and site permissions remain unconfirmed. A paper design confers no authority for a powered test.",
+    "references": [
+      "06_organizational/C1"
+    ]
+  },
+  "tradeoff_and_dissent": {
+    "text": "Innovation calls the proposed local workflow change incremental. Promethean’s tentative general label concerns a different question. Diffusion abstains at both general and campus levels. There is no supported peer deadline.",
+    "references": [
+      "02_innovation/C1",
+      "03_promethean/R1",
+      "04_diffusion/C1"
+    ]
+  },
+  "fallback": {
+    "text": "Retain manual handling. If a site owner cannot authorize observation, record the missing baseline and keep planning on paper.",
+    "references": [
+      "05_adoption/C1",
+      "07_landscape/C1"
+    ]
+  },
+  "reopen": {
+    "text": "The proposed facilities lead should take the cart baseline or access status, comparable quotes, site controls and named stop owner to the authorized director. The inherited brief proposes December 17, 2026 or earlier if ready.",
+    "references": [
+      "05_adoption/C1",
+      "06_organizational/C1"
+    ]
+  }
+}

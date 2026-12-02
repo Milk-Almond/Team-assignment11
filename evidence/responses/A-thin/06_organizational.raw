@@ -1,0 +1,44 @@
+{
+  "agent": {
+    "name": "Organizational Adoption Agent",
+    "specialty": "Organizational readiness and sustainment",
+    "version": "team-subagent-6-v1.0.0"
+  },
+  "analytical_question": "Can NYU design and then operate a bounded comparison of supervised humanoid tote placement with a staff cart and, if feasible, wheeled movement with a human handoff?",
+  "general_et_finding": "Physical mobile manipulation creates a need to govern how people and moving equipment share space, how workers recognize loss of control, and how they stop and recover work. R4 identifies risk assessment, guarding and training as considerations. The register does not establish the competence, reliability or maturity of a particular robot.",
+  "application_finding": "Moving a lightweight tote along one fixed, staff-only route to either of two low shelf positions makes shelf placement the part of the task worth comparing. Record successful stable placements, interventions, elapsed staff time and recovery on the same task with a manual cart and, if feasible, a wheeled robot with human handoff. No measured placement advantage is supplied.",
+  "organization_specific_finding": "Dominant unknown: who at NYU could authorize this site-specific operation, accept its residual risks and delegate an immediate stop with backup. Without that chain a supervisor may recognize an unsafe placement or entry but lack an agreed process to stop the test and prevent restart. Leadership/sponsorship: Unknown (critical) — the facilities director is proposed and delegation is unconfirmed; campus leadership would need to confirm decision rights. | Skills/training: Unknown (critical) — there is no evidence of trained, available supervision or ability to handle a stop and recovery. Proposed operations manager should verify coverage and competence separately. | Process/workflow: Partial (high) — a fixed route, two shelves and manual fallback are proposed. Site-specific exclusion, handoff, reset and incident procedures have not been rehearsed; proposed leads are operations and the EHS reviewer. | Infrastructure/data: Unknown (critical) — site, equipment fit, route accessibility, controls and camera/data use remain unverified. Proposed facilities and IT/privacy reviewers should inspect the actual setting. | Resources/budget: Unknown (high) — robot access, insurance, supervision time and funding are unverified; proposed procurement and facilities reviewers should cost the test. | Governance/risk: Unknown (critical) — no site approval or accepted risk plan is supplied. Proposed institutional risk, EHS and privacy reviewers should decide their respective issues. | Culture/change: Unknown (moderate) — worker feedback about accessibility, displacement, burden and reporting is unverified; proposed operations manager should elicit it from affected staff. | Operating ownership: Unknown (critical) — no named operator, delegated stop owner, incident backup or restart authority is evidenced; proposed director should seek explicit assignments.",
+  "evidence": [
+    {
+      "claim": "OSHA’s industrial-robot safety guidance identifies risk assessment, guarding, training and human-machine safety as considerations.",
+      "source_or_reference": "R4",
+      "date_or_recency": "Included at the 2026-11-17 cutoff; publication date and current applicability not established in the register",
+      "evidence_type": "Government guidance summarized in supplied dossier",
+      "notes": "Institutional EHS must verify applicability to the site and equipment. This supplies neither conformance evidence nor NYU clearance."
+    },
+    {
+      "claim": "The fixed-route tote trial, manual comparator and possible wheeled comparator are classroom proposals. NYU site, controls, authority, staffing, willingness, cost and performance are unknown.",
+      "source_or_reference": "C1",
+      "date_or_recency": "2026-11-17",
+      "evidence_type": "Hypothetical scenario input",
+      "notes": "Proposed safeguards and benefits cannot be counted as demonstrated operational capabilities."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "Narrowing the task may simplify supervision and measurement, but a restricted route, lightweight totes and proposed emergency stop have not been verified at any NYU site.",
+    "The register contains no representative field results or population observations. Relative benefit, widespread adoption and broader technological significance cannot be inferred here."
+  ],
+  "confidence_and_uncertainty": "High confidence the evidence supports design discussion only. Site fit, control effectiveness, operator competence, budget and comparative value remain unresolved. No evidence establishes that NYU has denied permission or failed a safety exercise.",
+  "value_opportunity_implication": "The proposed comparison could reveal whether flexible placement saves staff effort after counting supervision, handoff and recovery. If a cart or wheeled alternative meets the same need with less effort and acceptable handling, the trial would have identified a practical stopping point.",
+  "risk_governance_implication": "A moving trial requires institutional decisions on people, equipment, location, accessibility, data handling, insurance and incident response. Use R4 to frame questions for EHS; EHS, IT/privacy and the relevant NYU authorities must evaluate applicability and approval. Keep manual stockroom work available.",
+  "recommendation_management_implication": "REQUEST EVIDENCE — discovery/design only now. Withhold authorization for a moving stockroom trial. 1. P0, before commissioning a test: because authority and access are unknown, campus leadership and the proposed facilities director should identify the site, decision owner, delegated stop owner and incident backup in writing; this permits accountable design review. 2. P0, before equipment operation: because fit, risk acceptance and resources are unverified, proposed operations, EHS, procurement and IT/privacy reviewers should record a route and equipment assessment, accessibility and camera decisions, funding/coverage and signed dispositions. This establishes whether the proposed configuration may advance. 3. P0, before a moving comparison: because operator competence and controls are unevidenced, the proposed operations manager should show staffed coverage and an institutionally authorized supervised rehearsal of stop, access control, incident escalation, stable handling and manual fallback. EHS and the authorized decision owner should review the records before deciding on a bounded trial. 4. P1, after an approved short test: operations and workers should compare stable placement, interventions, staff time and incidents across applicable methods and record the reason for any omitted comparator. This informs whether further study is justified.",
+  "change_monitoring_triggers": [
+    "If subsequently authorized, the designated supervisor should stop on unexpected motion, contact or near miss, unstable placement, boundary breach, loss of supervision/stop capability or unapproved recording. Secure the area, notify the incident owner, return to manual stockroom work when safe and require an authorized restart decision.",
+    "Changes to site, route, load, robot/software, staff, camera handling or access arrangements require reassessment by the responsible reviewers. At the end of the agreed short test, compare outcomes and review worker reports before any further institutional decision."
+  ],
+  "abstention_or_more_information_needed": [
+    "Can campus leadership identify the site and provide the proposed director’s decision delegation, named stop owner, backup and restart authority? These are required for an accountable trial decision.",
+    "Can facilities, EHS, procurement and IT/privacy supply their site/equipment review, access, insurance, funding and data dispositions, including a decision on what safety guidance applies? They determine whether this specific design may proceed.",
+    "Can operations supply a staffing roster distinct from a witnessed control and recovery exercise, worker feedback, comparator protocol and proposed acceptance criteria? These determine readiness for a moving comparison."
+  ]
+}

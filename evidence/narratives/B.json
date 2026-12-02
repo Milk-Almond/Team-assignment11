@@ -1,0 +1,49 @@
+{
+  "proposed_action": {
+    "text": "Consider the four-week, internal-only shadow comparison under the assumed sandbox permission. Hold the start until the practice director confirms the proposed cap, reviewer coverage and stop delegation.",
+    "references": [
+      "05_adoption/B1",
+      "06_organizational/B1"
+    ]
+  },
+  "general": {
+    "text": "NIST identifies confabulation as an evaluation risk. The packet contains no measured local benefit and no representative peer adoption series.",
+    "references": [
+      "04_diffusion/S1",
+      "06_organizational/S1"
+    ]
+  },
+  "application": {
+    "text": "Use matched manual and assisted summaries. Count time spent checking and correcting source-linked claims. Proposed thresholds and the USD 2,000 cap are design inputs. Client delivery is outside scope.",
+    "references": [
+      "02_innovation/B1",
+      "06_organizational/B1"
+    ]
+  },
+  "organization": {
+    "text": "Permission for synthetic or public documents is a case assumption. Two trained analysts do not establish demonstrated error-detection ability, reserved time, or an incident backup.",
+    "references": [
+      "06_organizational/B1"
+    ]
+  },
+  "tradeoff_and_dissent": {
+    "text": "Adoption recommends a bounded experiment; Organizational Adoption requests readiness evidence before it starts. Waiting delays a reversible learning opportunity. Beginning without review coverage could allow a material error to escape.",
+    "references": [
+      "05_adoption/B1",
+      "06_organizational/B1"
+    ]
+  },
+  "fallback": {
+    "text": "Continue manual drafting. Stop the shadow run on out-of-scope access, an escaped material error, or a breached spending cap. Keep every draft internal.",
+    "references": [
+      "05_adoption/B1"
+    ]
+  },
+  "reopen": {
+    "text": "The practice director should review scope, cap, seeded-error checks and coverage before starting. Reassess matched outcomes on day 28 or at the first stop event.",
+    "references": [
+      "05_adoption/B1",
+      "06_organizational/B1"
+    ]
+  }
+}
