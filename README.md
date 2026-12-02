@@ -5,6 +5,8 @@ Seven specialists advise a manager on one technology, application and organizati
 
 [Run the advisor](RUN_AGENT.md) · [Three-case system test report](reports/system-test.md) · [Seven specialist versions](manifest.json) · [Original acceptance criteria](records/acceptance-baseline.md)
 
+[Submission report (PDF)](submission/Team_Lab_11_Milk_Almonds_System_Test_Report.pdf) · [Editable report (Word)](submission/Team_Lab_11_Milk_Almonds_System_Test_Report.docx)
+
 ## Run the demonstration
 
 From a terminal on macOS or Linux with Git and Python 3.9 or later:
