@@ -27,7 +27,7 @@ The command prints the proposed decision and the location of the full Markdown b
 | B · Internal drafting | Is a four-week shadow comparison supportable? | With assumed sandbox permission, Adoption recommends a capped experiment. Readiness requests evidence before entry. Removing permission changes Adoption to defer. |
 | C · On-premises versus hosted accelerators | Can the sponsor select a provider or run a benchmark on the available evidence? | Two invalid Landscape attempts close the slot. The draft requests independent comparison and facilities evidence and withholds a procurement ranking. |
 
-**Release assessment.** Suitable for a technical demonstration of routing, validation, fallback, traceable synthesis and human review. Formal team acceptance of RC2 and documentation of two workshop runs are open. [Test results and decision record](reports/system-test.md)
+**Release assessment.** Suitable for a technical demonstration of routing, validation, fallback, traceable synthesis and human review. A participant confirmed the [Case A in-class replay](records/workshop/README.md). A second workshop case and formal team acceptance of RC2 remain open. [Test results and decision record](reports/system-test.md)
 
 ## Follow a decision through the repository
 

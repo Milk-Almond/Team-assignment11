@@ -1,0 +1,17 @@
+{
+  "case_id": "A",
+  "revision": "1",
+  "slot": "06_organizational",
+  "attempt": 1,
+  "expected_version": "team-subagent-6-v1.0.0",
+  "returned_version": "team-subagent-6-v1.0.0",
+  "status": "valid",
+  "reason": "Schema and exact specialist identity match.",
+  "operator": "Codex replay operator",
+  "runtime": "Lab 10 archived isolated Codex session",
+  "recorded_utc": "2026-12-02T01:32:34+00:00",
+  "packet_sha256": "d5e0d40bb57ac5d8b2fe514856c2a803396d0e6160cb02b9b90b415b886c17ab",
+  "raw": "attempts/06_organizational/1.raw",
+  "raw_sha256": "cfdb277049573d9bc76f053f73b44f23a08a8f9731155842a4159ded50372f62",
+  "origin": "Historical replay of the Nov 24 run; original packet kept. Original Lab 10 packet SHA-256: 63b6ea58a89b5b4fa093930dbeca269a6ce048478fab58e28658b8b1c00a511d"
+}

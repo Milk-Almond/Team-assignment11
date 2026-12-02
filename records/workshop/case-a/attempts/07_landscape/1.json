@@ -1,0 +1,17 @@
+{
+  "case_id": "A",
+  "revision": "1",
+  "slot": "07_landscape",
+  "attempt": 1,
+  "expected_version": "lab09-landscape-v1.0.0-rc1",
+  "returned_version": "lab09-landscape-v1.0.0-rc1",
+  "status": "valid",
+  "reason": "Schema and exact specialist identity match.",
+  "operator": "Codex replay operator",
+  "runtime": "Lab 10 archived isolated Codex session",
+  "recorded_utc": "2026-12-02T01:32:34+00:00",
+  "packet_sha256": "b605a36a7b10e9777fd85864166c574cbd38c49277f764e09efc58d38d02d869",
+  "raw": "attempts/07_landscape/1.raw",
+  "raw_sha256": "48e529fbb3e1bd5b5b61ca785d1a7475c523f3fe745de21884cac37ddcbe7a75",
+  "origin": "Historical replay of the Nov 24 run; original packet kept. Original Lab 10 packet SHA-256: 60810f8d50bdfbe427716d61391487b3bf0bd3bc828a0f646330d2c57f62187a"
+}

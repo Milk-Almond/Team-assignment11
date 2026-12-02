@@ -1,0 +1,17 @@
+{
+  "case_id": "A",
+  "revision": "1",
+  "slot": "05_adoption",
+  "attempt": 1,
+  "expected_version": "1.2-team-review",
+  "returned_version": "1.2-team-review",
+  "status": "qualified",
+  "reason": "Explicit abstention language; inspect scope and information requests.",
+  "operator": "Codex replay operator",
+  "runtime": "Lab 10 archived isolated Codex session",
+  "recorded_utc": "2026-12-02T01:32:34+00:00",
+  "packet_sha256": "c2e8f1b827271ba81ddf241d1f8ff159d800c2f6f17308cd01fcc02ff330605b",
+  "raw": "attempts/05_adoption/1.raw",
+  "raw_sha256": "bfe0c2221f1b3a223c4667ee089f4188b72c173b8c3872bc02ce558a27600180",
+  "origin": "Historical replay of the Nov 24 run; original packet kept. Original Lab 10 packet SHA-256: cca1a2e699d553f48817c694b95a72907ffd9de563d1501f0c5e0b0b5380adb4"
+}

@@ -1,0 +1,17 @@
+{
+  "case_id": "A",
+  "revision": "1",
+  "slot": "01_creation",
+  "attempt": 1,
+  "expected_version": "team-1.0.0",
+  "returned_version": "team-1.0.0",
+  "status": "valid",
+  "reason": "Schema and exact specialist identity match.",
+  "operator": "Codex replay operator",
+  "runtime": "Lab 10 archived isolated Codex session",
+  "recorded_utc": "2026-12-02T01:32:34+00:00",
+  "packet_sha256": "93ae0b67244beec02102efbbb026a0fb2f25e19e73254cd14e4f259f39804681",
+  "raw": "attempts/01_creation/1.raw",
+  "raw_sha256": "0f6e9818fc3328a0478ca6416fb25407de7aec95db855c559d42047e0c71e08a",
+  "origin": "Historical replay of the Nov 24 run; original packet kept. Original Lab 10 packet SHA-256: 0690ecbf0cbc4bf10ff2c01f499893a56489e5ea777381558d74e6233f103123"
+}

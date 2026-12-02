@@ -8,7 +8,7 @@
 | --- | --- |
 | Prior design and stockroom review | The [Lab 10 contribution record](https://github.com/Milk-Almond/Team-Assignment10/blob/eac81b6363cace94fbbc0becf809158ecce668c6/README.md) identifies Meilin (manager brief), Soley (inventory and routing), Harry (sources), Yulia (fallback and authority) and Alexandra (tests). These are historical Lab 10 roles. |
 | Lab 11 technical integration | Codex adapted the frozen packet workflow, used the pinned specialist snapshots, assembled the runner, collected specialist outputs, injected the predefined hostile deliveries, synthesized the evidence, ran regressions and versioned the abstention-label correction. Each specialist received its own dossier. The integration operator did not edit returned model replies. |
-| Lab 11 workshop and team judgment | Integrator/operator, evidence keeper, test lead, skeptic, in-class timestamps and named release reviewer have not been supplied. The team can append authenticated source records or identify a blocker. No new individual contribution or attendance is inferred from a prior lab. |
+| Lab 11 workshop and team judgment | A participant confirmed running Case A in class at 8:32 p.m. New York time on December 1. The [workshop record](workshop/README.md) includes the original attempt logs. The second classroom case, full workshop role assignments and named release reviewer remain open. |
 | Final posting | An authorized team member owns any Brightspace submission and private repository access for the intended audience. |
 
 ## Seven Agent Records and remaining version issues
