@@ -7,7 +7,7 @@ On December 1, 2026, Team Milk Almonds approved **`lab11-rc2` for the final demo
 | Team member | Lab 11 responsibility |
 | --- | --- |
 | Meilin | Ran the demonstration commands. |
-| Shuoying Wang | Review. |
+| Shuoying | Review. |
 | Shenghao, Yulia and Alexandra | Review and report writing. |
 
 In B, the application detected an obsolete specialist version and validated the retry. Removing the assumed sandbox permission changed Adoption's recommendation to defer while the seven general technology findings remained stable. These results support showing how an organizational constraint changes a management decision. Human reviewers still judge whether cited evidence supports each consequential claim and how unresolved disagreement should affect the recommendation. [Workshop evidence](workshop/README.md) · [System test report](../reports/system-test.md)
